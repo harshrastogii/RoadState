@@ -43,7 +43,7 @@ export default function Page(){
     <footer><div className="wrap">
       <div className="foot-data">Data: Northern Territory Government, Annual Traffic Report {meta.latest} (CC-BY).
         Independent project, not affiliated with or endorsed by the NT Government.</div>
-      <div className="foot-by">Built by <a href="https://harshrastogii.com" target="_blank" rel="noopener">Harsh Rastogi</a></div>
+      <div className="foot-by">Built by <a href="https://harshrastogi.au" target="_blank" rel="noopener">Harsh Rastogi</a></div>
       <a className="kofi" href="https://ko-fi.com/harshrastogi" target="_blank" rel="noopener">☕ Support this project</a>
     </div></footer>
   </>;

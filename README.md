@@ -1,6 +1,6 @@
 # RoadState (Next.js + Visx)
 
-**Live:** https://roadstate.harshrastogii.com
+**Live:** https://roadstate.vercel.app
 
 Interactive report on NT traffic, commuting and wet-season road access.
 Built from the NT Government *Annual Traffic Report 2023* (CC-BY). Static site — no backend.

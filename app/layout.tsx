@@ -4,7 +4,7 @@ import "./globals.css";
 const description="An interactive report on Northern Territory traffic, commuting and wet-season road access, built from open NT Government data.";
 
 export const metadata:Metadata={
-  metadataBase:new URL("https://roadstate.harshrastogii.com"),
+  metadataBase:new URL("https://roadstate.vercel.app"),
   title:"RoadState — access, not congestion",
   description,
   openGraph:{
