@@ -135,7 +135,7 @@ export function SeasonBars({data,height=340}:{
         <AxisLeft scale={y} numTicks={4} {...axisProps}/>
       </Group></svg>;}}</ParentSize>
     {tooltipOpen&&tooltipData&&<TooltipWithBounds top={tooltipTop} left={tooltipLeft} style={tipStyle}>
-      <b>{tooltipData.month}</b> · {tooltipData.season}<br/>{tooltipData.events} starting
+      <b>{tooltipData.month}</b> · {tooltipData.season}<br/>{tooltipData.events} rows per report year
     </TooltipWithBounds>}
   </div>;
 }

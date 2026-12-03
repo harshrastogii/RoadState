@@ -1,0 +1,6 @@
+site,road,location,year,value_2023_report,value_2025_report,note
+UDVDP005,Dick Ward Drive,At Treatment Works,2021,9809,11809,
+RAVDP013,Larapinta Drive,30km North of Kings Canyon (at jump up),2020,20,40,
+UDVDP014,Stuart Highway,650m West of Amy Johnson Avenue,2023,16684,17990,
+UDVDP017,Stuart Highway,500m West of Howard Springs Road,2023,14014,27571,The 2023 report's ~27.6k Stuart Highway reading is attributed to UDVDP017 in the 2025 report
+UDVDP020,Stuart Highway,500m North of Arnhem Highway,2023,27602,12626,The 2023 report listed this as the busiest Stuart Highway counter
