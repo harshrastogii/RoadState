@@ -17,7 +17,7 @@ export default function TabOverview(){
   return <section className="tab">
     <div className="hero fadeUp">
       <div className="num">{meta.change2014Pct>0?"+":""}{meta.change2014Pct}%</div>
-      <div className="txt">Average daily traffic across the same <b>{meta.panelStations} vehicle count stations</b>
+      <div className="txt">Average daily traffic across the same <b>{meta.panelStations} vehicle count stations</b>{" "}
         rose from 2014 to 2025. The recent 2020–25 comparison is <b>+{meta.change2020Pct}%</b>.</div>
     </div>
 
