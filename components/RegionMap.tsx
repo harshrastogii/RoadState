@@ -31,6 +31,6 @@ export default function RegionMap({height=300}:{height?:number}){
     {hover&&(()=>{const p=pts.find(x=>x.region===hover)!;
       return <div style={{position:"absolute",top:8,right:8,background:C.ink,color:"#fff",
         padding:"7px 11px",borderRadius:4,fontSize:12,fontFamily:"var(--sans)"}}>
-        <b>{p.region}</b><br/>{fmt(p.aadt)} veh/day total</div>;})()}
+        <b>{p.region}</b><br/>{fmt(p.aadt)} veh/day per station<br/>{p.stationCount} primary stations</div>;})()}
   </div>;
 }
