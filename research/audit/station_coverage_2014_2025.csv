@@ -1,0 +1,104 @@
+site,road,region,table,months_present,months_possible,missing,longest_gap_months,flagged_months,first_year,last_year,years_present,location_variants,in_73_panel
+RAVDP001,Stuart Highway,Alice Springs,2.2,144,144,0,0,0,2014,2025,12,1,1
+RAVDP002,Larapinta Drive,Alice Springs,2.2,144,144,0,0,0,2014,2025,12,5,1
+RAVDP003,Stuart Highway,Alice Springs,2.2,144,144,0,0,1,2014,2025,12,1,1
+RAVDP004,Plenty Highway,Alice Springs,2.2,144,144,0,0,0,2014,2025,12,4,1
+RAVDP005,Tanami Road,Alice Springs,2.2,144,144,0,0,1,2014,2025,12,3,1
+RAVDP006,Ross Highway,Alice Springs,2.2,144,144,0,0,5,2014,2025,12,2,1
+RAVDP007,Lasseter Highway,Alice Springs,2.2,144,144,0,0,0,2014,2025,12,2,1
+RAVDP008,Lasseter Highway,Alice Springs,2.2,144,144,0,0,0,2014,2025,12,5,1
+RAVDP009,Luritja Road,Alice Springs,2.2,144,144,0,0,1,2014,2025,12,3,1
+RAVDP010,Stuart Highway,Alice Springs,2.2,144,144,0,0,0,2014,2025,12,2,1
+RAVDP011,Namatjira Drive,Alice Springs,2.2,144,144,0,0,1,2014,2025,12,2,1
+RAVDP012,Namatjira Drive,Alice Springs,2.2,144,144,0,0,2,2014,2025,12,3,1
+RAVDP013,Larapinta Drive,Alice Springs,2.2,144,144,0,0,4,2014,2025,12,3,1
+RAVDP014,Stuart Highway,Alice Springs,2.2,144,144,0,0,3,2014,2025,12,5,1
+RAVDP064,Tjukaruru Road,Alice Springs,2.2,144,144,0,0,4,2014,2025,12,2,1
+RDVDC056,Port Keats Road,Darwin,2.2,12,144,132,72,0,2019,2019,1,1,0
+RDVDP002,Stuart Highway,Darwin,2.2,144,144,0,0,1,2014,2025,12,3,0
+RDVDP003,Stuart Highway,Darwin,2.2,144,144,0,0,0,2014,2025,12,2,0
+RDVDP004,Kakadu Highway,Darwin,2.2,144,144,0,0,1,2014,2025,12,1,1
+RDVDP005,Stuart Highway,Darwin,2.2,144,144,0,0,3,2014,2025,12,1,0
+RDVDP007,Arnhem Highway,Darwin,2.2,144,144,0,0,8,2014,2025,12,3,1
+RDVDP009,Cox Peninsula Road,Darwin,2.2,144,144,0,0,1,2014,2025,12,1,1
+RDVDP010,Cox Peninsula Road,Darwin,2.2,144,144,0,0,1,2014,2025,12,1,1
+RDVDP014,Litchfield Park Road,Darwin,2.2,144,144,0,0,7,2014,2025,12,1,1
+RDVDP015,Batchelor Road,Darwin,2.2,144,144,0,0,0,2014,2025,12,1,1
+RDVDP016,Oenpelli Road,Darwin,2.2,144,144,0,0,0,2014,2025,12,1,1
+RDVDP018,Arnhem Highway,Darwin,2.2,144,144,0,0,2,2014,2025,12,2,1
+RDVDP021,Gunn Point Road,Darwin,2.2,144,144,0,0,5,2014,2025,12,2,1
+RDVDP022,Dorat Road,Darwin,2.2,144,144,0,0,6,2014,2025,12,2,1
+RDVDP032,Fog Bay Road,Darwin,2.2,144,144,0,0,2,2014,2025,12,2,1
+RDVDP035,Litchfield Park Road,Darwin,2.2,144,144,0,0,0,2014,2025,12,1,1
+RDVDP037,Daly River Road,Darwin,2.2,144,144,0,0,0,2014,2025,12,1,1
+RDVDP043,Ooloo Road,Darwin,2.2,144,144,0,0,2,2014,2025,12,1,1
+RDVDP044,Kakadu Highway,Darwin,2.2,144,144,0,0,1,2014,2025,12,2,1
+RDVDP049,Stuart Highway,Darwin,2.2,84,144,60,60,0,2019,2025,7,2,0
+RDVDP056,Port Keats Road,Darwin,2.2,60,144,84,72,16,2020,2025,5,1,0
+REVDP001,Central Arnhem Road,East Arnhem,2.2,114,144,30,15,2,2014,2025,11,2,0
+RKVBP007,Roper Highway,Katherine,2.2,12,144,132,132,2,2014,2014,1,1,0
+RKVDP001,Stuart Highway,Katherine,2.2,144,144,0,0,1,2014,2025,12,3,1
+RKVDP003,Stuart Highway,Katherine,2.2,144,144,0,0,0,2014,2025,12,3,1
+RKVDP004,Victoria Highway,Katherine,2.2,144,144,0,0,0,2014,2025,12,2,1
+RKVDP005,Buntine Highway,Katherine,2.2,144,144,0,0,4,2014,2025,12,1,1
+RKVDP006,Central Arnhem,Katherine,2.2,144,144,0,0,2,2014,2025,12,1,1
+RKVDP007,Roper Highway,Katherine,2.2,132,144,12,12,0,2015,2025,11,2,0
+RKVDP008,Carpentaria Highway,Katherine,2.2,144,144,0,0,21,2014,2025,12,1,1
+RKVDP009,Katherine Gorge,Katherine,2.2,144,144,0,0,3,2014,2025,12,2,1
+RKVDP010,Victoria Highway,Katherine,2.2,144,144,0,0,4,2014,2025,12,1,1
+RKVDP012,Stuart Highway,Katherine,2.2,144,144,0,0,0,2014,2025,12,2,1
+RTVDP001,Stuart Highway,Tennant Creek,2.2,144,144,0,0,4,2014,2025,12,1,1
+RTVDP002,Stuart Highway,Tennant Creek,2.2,144,144,0,0,2,2014,2025,12,2,1
+RTVDP003,Stuart Highway,Tennant Creek,2.2,144,144,0,0,3,2014,2025,12,1,1
+RTVDP005,Barkly Highway,Tennant Creek,2.2,144,144,0,0,0,2014,2025,12,1,1
+RTVDP006,Tablelands Highway,Tennant Creek,2.2,144,144,0,0,12,2014,2025,12,2,1
+RTVDP007,Barkly Highway,Tennant Creek,2.2,144,144,0,0,5,2014,2025,12,1,1
+UAVDP002,Stuart Highway,Alice Springs,1.2,144,144,0,0,0,2014,2025,12,2,1
+UAVDP003,Undoolya Road,Alice Springs,1.2,144,144,0,0,0,2014,2025,12,2,0
+UAVDP004,Larapinta Drive,Alice Springs,1.2,144,144,0,0,0,2014,2025,12,2,1
+UAVDP005,Stuart Highway,Alice Springs,1.2,144,144,0,0,0,2014,2025,12,2,0
+UAVDP007,Stuart Highway,Alice Springs,1.2,144,144,0,0,0,2014,2025,12,1,0
+UAVDP008,Stott Terrace,Alice Springs,1.2,144,144,0,0,1,2014,2025,12,2,1
+UAVDP009,Stott Terrace,Alice Springs,1.2,144,144,0,0,1,2014,2025,12,2,1
+UAVDP010,Stuart Highway,Alice Springs,1.2,144,144,0,0,0,2014,2025,12,1,0
+UAVDP011,Ross Highway,Alice Springs,1.2,144,144,0,0,0,2014,2025,12,4,1
+UAVDP012,Stephens Road,Alice Springs,1.2,144,144,0,0,0,2014,2025,12,1,1
+UAVDP013,Larapinta Drive,Alice Springs,1.2,144,144,0,0,0,2014,2025,12,1,1
+UAVDP099,Santa Teresa Road,Alice Springs,1.2,12,144,132,132,0,2025,2025,1,1,0
+UDVDP001,Stuart Highway,Darwin,1.2,144,144,0,0,3,2014,2025,12,3,1
+UDVDP002,Bagot Road,Darwin,1.2,144,144,0,0,0,2014,2025,12,2,1
+UDVDP003,Stuart Highway,Darwin,1.2,144,144,0,0,2,2014,2025,12,2,1
+UDVDP004,Gilruth Avenue,Darwin,1.2,144,144,0,0,0,2014,2025,12,1,1
+UDVDP005,Dick Ward Drive,Darwin,1.2,144,144,0,0,0,2014,2025,12,1,1
+UDVDP006,Tiger Brennan Drive,Darwin,1.2,144,144,0,0,10,2014,2025,12,4,1
+UDVDP007,McMinn Street,Darwin,1.2,144,144,0,0,4,2014,2025,12,3,0
+UDVDP008,McMillans Road,Darwin,1.2,144,144,0,0,0,2014,2025,12,2,0
+UDVDP009,Trower Road,Darwin,1.2,144,144,0,0,5,2014,2025,12,2,1
+UDVDP010,Stuart Highway,Darwin,1.2,144,144,0,0,2,2014,2025,12,2,1
+UDVDP012,Vanderlin Drive,Darwin,1.2,144,144,0,0,2,2014,2025,12,2,1
+UDVDP013,Vanderlin Drive,Darwin,1.2,144,144,0,0,2,2014,2025,12,2,1
+UDVDP014,Stuart Highway,Darwin,1.2,144,144,0,0,4,2014,2025,12,3,1
+UDVDP015,Roystonea Avenue,Darwin,1.2,109,144,35,19,0,2014,2025,11,2,0
+UDVDP016,Tiger Brennan Drive,Darwin,1.2,144,144,0,0,12,2014,2025,12,2,1
+UDVDP017,Stuart Highway,Darwin,1.2,144,144,0,0,1,2014,2025,12,4,1
+UDVDP018,Howard Springs Road,Darwin,1.2,144,144,0,0,0,2014,2025,12,2,0
+UDVDP019,Arnhem Highway,Darwin,1.2,144,144,0,0,6,2014,2025,12,2,1
+UDVDP020,Stuart Highway,Darwin,1.2,144,144,0,0,5,2014,2025,12,2,1
+UDVDP021,McMillans Road,Darwin,1.2,144,144,0,0,0,2014,2025,12,2,0
+UDVDP022,Tiger Brennan Drive,Darwin,1.2,144,144,0,0,14,2014,2025,12,2,1
+UDVDP023,Lambrick Avenue,Darwin,1.2,144,144,0,0,0,2014,2025,12,1,0
+UDVDP024,Temple Terrace,Darwin,1.2,129,144,15,15,0,2014,2025,12,2,1
+UDVDP026,Amy Johnson Avenue,Darwin,1.2,144,144,0,0,0,2014,2025,12,2,1
+UDVDP028,Berrimah Road,Darwin,1.2,141,144,3,3,13,2014,2025,12,2,0
+UDVDP029,Berrimah Road,Darwin,1.2,144,144,0,0,0,2014,2025,12,2,1
+UDVDP030,Roystonea Avenue,Darwin,1.2,36,144,108,60,0,2018,2020,3,3,0
+UDVDP032,Tiger Brennan Drive,Darwin,1.2,36,144,108,60,0,2018,2020,3,3,0
+UDVDP034,Stuart Highway,Darwin,1.2,84,144,60,60,0,2019,2025,7,1,0
+UDVDP061,Elrundie Avenue,Darwin,1.2,144,144,0,0,4,2014,2025,12,2,1
+UDVDP085,Kirkland Road,Darwin,1.2,144,144,0,0,0,2014,2025,12,5,0
+UKVDP001,Stuart Highway,Katherine,1.2,144,144,0,0,2,2014,2025,12,2,0
+UKVDP002,Stuart Highway,Katherine,1.2,144,144,0,0,0,2014,2025,12,2,0
+UKVDP003,Victoria Highway,Katherine,1.2,144,144,0,0,2,2014,2025,12,2,0
+UKVDP004,Giles Street,Katherine,1.2,144,144,0,0,2,2014,2025,12,3,0
+UKVDP005,Stuart Highway,Katherine,1.2,144,144,0,0,1,2014,2025,12,2,0
+UTVDP002,Stuart Highway,Tennant Creek,1.2,144,144,0,0,4,2014,2025,12,2,1

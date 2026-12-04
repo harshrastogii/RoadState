@@ -1,0 +1,82 @@
+site,year,month,reason
+RAVDP002,2022,,year mean 448 vs 2025-report AADT 400
+RAVDP002,2025,,year mean 346 vs 2025-report AADT 247
+RAVDP007,2019,11.0,value 1071 vs usual 221
+RAVDP009,2022,,year mean 199 vs 2025-report AADT 185
+RAVDP010,2017,,year mean 531 vs 2025-report AADT 562
+RAVDP011,2021,,year mean 217 vs 2025-report AADT 200
+RAVDP013,2020,,year mean 20 vs 2025-report AADT 40
+RAVDP014,2016,,year mean 694 vs 2025-report AADT 655
+RAVDP014,2022,,year mean 624 vs 2025-report AADT 574
+RAVDP064,2017,,year mean 29 vs 2025-report AADT 33
+RAVDP064,2018,,year mean 44 vs 2025-report AADT 49
+RAVDP064,2022,,year mean 36 vs 2025-report AADT 49
+RAVDP064,2019,1.0,value 59 vs usual 18
+RAVDP064,2019,2.0,value 71 vs usual 20
+RAVDP064,2023,1.0,value 64 vs usual 18
+RAVDP064,2023,2.0,value 81 vs usual 20
+RAVDP064,2023,3.0,value 74 vs usual 22
+RDVDP005,2023,5.0,value 0 vs usual 1313
+RDVDP005,2023,6.0,value 0 vs usual 1650
+RDVDP007,2022,3.0,value 91 vs usual 1098
+RDVDP009,2022,12.0,value 31721 vs usual 1886
+RDVDP014,2022,1.0,value 166 vs usual 54
+RDVDP014,2024,2.0,value 213 vs usual 54
+RDVDP014,2024,3.0,value 250 vs usual 71
+RDVDP014,2025,1.0,value 170 vs usual 54
+RDVDP021,2016,,year mean 410 vs 2025-report AADT 433
+RDVDP037,2025,,year mean 147 vs 2025-report AADT 158
+RDVDP043,2014,,year mean 113 vs 2025-report AADT 124
+RKVDP006,2023,,year mean 162 vs 2025-report AADT 195
+RKVDP006,2023,11.0,value 0 vs usual 176
+RKVDP006,2023,12.0,value 0 vs usual 158
+RKVDP008,2023,,year mean 22 vs 2025-report AADT 90
+RKVDP008,2023,4.0,value 0 vs usual 68
+RKVDP008,2023,5.0,value 0 vs usual 86
+RKVDP008,2023,6.0,value 0 vs usual 110
+RKVDP008,2023,7.0,value 0 vs usual 118
+RKVDP008,2023,8.0,value 0 vs usual 110
+RKVDP008,2023,9.0,value 0 vs usual 90
+RKVDP008,2023,10.0,value 0 vs usual 80
+RKVDP008,2023,11.0,value 0 vs usual 68
+RKVDP008,2023,12.0,value 0 vs usual 53
+RKVDP010,2016,,year mean 315 vs 2025-report AADT 265
+RKVDP010,2023,,year mean 257 vs 2025-report AADT 309
+RTVDP001,2023,,year mean 368 vs 2025-report AADT 396
+RTVDP001,2023,7.0,value 0 vs usual 740
+RTVDP007,2016,,year mean 254 vs 2025-report AADT 380
+UAVDP003,2022,8.0,value 21370 vs usual 5820
+UDVDP001,2014,,year mean 19076 vs 2025-report AADT 18118
+UDVDP003,2015,,year mean 25643 vs 2025-report AADT 27049
+UDVDP005,2021,,year mean 9639 vs 2025-report AADT 11809
+UDVDP005,2021,1.0,value 184 vs usual 11802
+UDVDP005,2021,2.0,value 234 vs usual 13481
+UDVDP005,2021,3.0,value 233 vs usual 13691
+UDVDP005,2021,4.0,value 217 vs usual 13455
+UDVDP006,2014,,year mean 21780 vs 2025-report AADT 20544
+UDVDP009,2015,,year mean 28716 vs 2025-report AADT 26968
+UDVDP013,2014,,year mean 19104 vs 2025-report AADT 21697
+UDVDP014,2022,,year mean 10532 vs 2025-report AADT 18055
+UDVDP014,2023,,year mean 16683 vs 2025-report AADT 17990
+UDVDP014,2025,,year mean 16122 vs 2025-report AADT 17025
+UDVDP014,2022,1.0,value 0 vs usual 15768
+UDVDP014,2022,2.0,value 0 vs usual 18079
+UDVDP014,2022,3.0,value 0 vs usual 18038
+UDVDP014,2022,4.0,value 0 vs usual 17980
+UDVDP014,2022,5.0,value 0 vs usual 19782
+UDVDP020,2025,,year mean 12108 vs 2025-report AADT 13030
+UDVDP020,2021,3.0,value 35981 vs usual 11617
+UDVDP020,2025,12.0,value 1176 vs usual 10934
+UDVDP022,2016,,year mean 15959 vs 2025-report AADT 15075
+UDVDP023,2022,2.0,value 406 vs usual 13351
+UDVDP029,2015,,year mean 1065 vs 2025-report AADT 1006
+UDVDP029,2016,,year mean 1118 vs 2025-report AADT 983
+UDVDP029,2025,,year mean 1780 vs 2025-report AADT 1968
+UKVDP005,2023,5.0,value 0 vs usual 6452
+UKVDP005,2023,6.0,value 0 vs usual 6748
+UKVDP005,2023,7.0,value 0 vs usual 6844
+UKVDP005,2023,8.0,value 0 vs usual 6605
+UKVDP005,2023,9.0,value 0 vs usual 6294
+UKVDP005,2023,10.0,value 0 vs usual 6194
+UKVDP005,2023,11.0,value 0 vs usual 5929
+UKVDP005,2023,12.0,value 0 vs usual 5138

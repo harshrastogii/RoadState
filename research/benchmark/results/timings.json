@@ -1,0 +1,62 @@
+{
+ "copy_last_year": {
+  "seconds_all_runs": 0.0,
+  "device": "cpu",
+  "note": "simple method"
+ },
+ "avg_last_3_years": {
+  "seconds_all_runs": 0.0,
+  "device": "cpu",
+  "note": "simple method"
+ },
+ "ets": {
+  "seconds_all_runs": 38.8,
+  "device": "cpu",
+  "note": "simple method"
+ },
+ "boosted_trees": {
+  "seconds_all_runs": 9.5,
+  "device": "cpu",
+  "note": "simple method"
+ },
+ "chronos_bolt_base": {
+  "seconds_all_runs": 2.4,
+  "device": "mps",
+  "note": "zero-shot, amazon/chronos-bolt-base"
+ },
+ "chronos_2": {
+  "seconds_all_runs": 3.8,
+  "device": "mps",
+  "note": "zero-shot, amazon/chronos-2"
+ },
+ "timesfm_2_5": {
+  "seconds_all_runs": 163.8,
+  "device": "cpu",
+  "note": "zero-shot, google/timesfm-2.5-200m-pytorch"
+ },
+ "timesfm_3": {
+  "seconds_all_runs": 32.0,
+  "device": "cpu",
+  "note": "zero-shot, google/timesfm-3.0-pytorch"
+ },
+ "ttm_r2": {
+  "seconds_all_runs": 4.3,
+  "device": "cpu",
+  "note": "zero-shot, ibm-granite/granite-timeseries-ttm-r2, frequency token 0 (unknown)"
+ },
+ "moirai_2_small": {
+  "seconds_all_runs": 0.6,
+  "device": "cpu",
+  "note": "zero-shot, Salesforce/moirai-2.0-R-small"
+ },
+ "ttm_r2_hourly_token": {
+  "seconds_all_runs": 0.3,
+  "device": "cpu",
+  "note": "zero-shot, ibm-granite/granite-timeseries-ttm-r2, frequency token 7 (hourly)"
+ },
+ "moment_large_probe": {
+  "seconds_all_runs": 1718.6,
+  "device": "mps",
+  "note": "AutonLab/MOMENT-1-large, frozen encoder + fitted linear output layer (not zero-shot)"
+ }
+}

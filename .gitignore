@@ -2,3 +2,8 @@ node_modules
 .next
 .DS_Store
 tsconfig.tsbuildinfo
+research/sources/
+research/.venv/
+research/.venv-ttm/
+research/.venv-moirai/
+research/.venv-moment/

@@ -1,0 +1,102 @@
+site,road,location,region,table,months_present,months_possible,missing,longest_gap_months,shaded_months,years_present,in_73_panel
+RAVDP001,Stuart Highway,3km North of Alice Springs,Alice Springs,2.2,60,60,0,0,0,2019 2020 2021 2022 2023,1
+RAVDP002,Larapinta Drive,1km East of Larapinta/Namatjira Intersection,Alice Springs,2.2,60,60,0,0,0,2019 2020 2021 2022 2023,1
+RAVDP003,Stuart Highway,200m North of Kulgera,Alice Springs,2.2,60,60,0,0,0,2019 2020 2021 2022 2023,1
+RAVDP004,Plenty Highway,3.3km East of Stuart Highway,Alice Springs,2.2,60,60,0,0,0,2019 2020 2021 2022 2023,1
+RAVDP005,Tanami Road,23km West of Stuart Highway,Alice Springs,2.2,60,60,0,0,0,2019 2020 2021 2022 2023,1
+RAVDP006,Ross Highway,6.5km East of Stuart Highway,Alice Springs,2.2,60,60,0,0,0,2019 2020 2021 2022 2023,1
+RAVDP007,Lasseter Highway,500m West of Stuart Highway,Alice Springs,2.2,60,60,0,0,0,2019 2020 2021 2022 2023,1
+RAVDP008,Lasseter Highway,500m East of Yulara / Airport Intersection,Alice Springs,2.2,60,60,0,0,0,2019 2020 2021 2022 2023,1
+RAVDP009,Luritja Road,500m East of Kings Canyon Ranger Station,Alice Springs,2.2,60,60,0,0,0,2019 2020 2021 2022 2023,1
+RAVDP010,Stuart Highway,100km South of Alice Springs,Alice Springs,2.2,60,60,0,0,0,2019 2020 2021 2022 2023,1
+RAVDP011,Namatjira Drive,5km West of Larapinta Junction,Alice Springs,2.2,60,60,0,0,0,2019 2020 2021 2022 2023,1
+RAVDP012,Namatjira Drive,5km South of Beer Can Corner,Alice Springs,2.2,60,60,0,0,0,2019 2020 2021 2022 2023,1
+RAVDP013,Larapinta Drive,30km North of Kings Canyon (at jump up),Alice Springs,2.2,60,60,0,0,0,2019 2020 2021 2022 2023,1
+RAVDP014,Stuart Highway,1.5km North of Tanami Highway,Alice Springs,2.2,60,60,0,0,0,2019 2020 2021 2022 2023,1
+RAVDP064,Tjukaruru Road,7km West of Kata Tjuta,Alice Springs,2.2,60,60,0,0,0,2019 2020 2021 2022 2023,1
+RDVDC056,Port Keats Road,5km West of Daly River Crossing,Darwin,2.2,12,60,48,48,0,2019,0
+RDVDP002,Stuart Highway,2km North of Manton Dam Turn Off,Darwin,2.2,60,60,0,0,0,2019 2020 2021 2022 2023,0
+RDVDP003,Stuart Highway,500m South of Adelaide River Bridge,Darwin,2.2,60,60,0,0,0,2019 2020 2021 2022 2023,0
+RDVDP004,Kakadu Highway,3km South of Arnhem Highway,Darwin,2.2,60,60,0,0,0,2019 2020 2021 2022 2023,1
+RDVDP005,Stuart Highway,2km North of Kakadu Highway,Darwin,2.2,60,60,0,0,2,2019 2020 2021 2022 2023,0
+RDVDP007,Arnhem Highway,2km West of Adelaide River Bridge,Darwin,2.2,60,60,0,0,0,2019 2020 2021 2022 2023,1
+RDVDP009,Cox Peninsula Road,4km West of Stuart Highway,Darwin,2.2,60,60,0,0,0,2019 2020 2021 2022 2023,1
+RDVDP010,Cox Peninsula Road,At Pioneer Creek Bridge,Darwin,2.2,60,60,0,0,0,2019 2020 2021 2022 2023,1
+RDVDP014,Litchfield Park Road,2km West of Cox Peninsula Road,Darwin,2.2,60,60,0,0,0,2019 2020 2021 2022 2023,1
+RDVDP015,Batchelor Road,5km West of Stuart Highway,Darwin,2.2,60,60,0,0,0,2019 2020 2021 2022 2023,1
+RDVDP016,Oenpelli Road,1km North of Arnhem Highway,Darwin,2.2,60,60,0,0,0,2019 2020 2021 2022 2023,1
+RDVDP018,Arnhem Highway,9.5km East of Point Stuart Road,Darwin,2.2,60,60,0,0,0,2019 2020 2021 2022 2023,1
+RDVDP021,Gunn Point Road,700m West of Howard River Bridge,Darwin,2.2,60,60,0,0,0,2019 2020 2021 2022 2023,1
+RDVDP022,Dorat Road,3.5km West of Stuart Highway,Darwin,2.2,60,60,0,0,0,2019 2020 2021 2022 2023,1
+RDVDP032,Fog Bay Road,2km West of Cox Peninsula Road,Darwin,2.2,60,60,0,0,0,2019 2020 2021 2022 2023,1
+RDVDP035,Litchfield Park Road,5km West of Finnis River Crossing,Darwin,2.2,60,60,0,0,0,2019 2020 2021 2022 2023,1
+RDVDP037,Daly River Road,1km West of Dorat Road,Darwin,2.2,60,60,0,0,0,2019 2020 2021 2022 2023,1
+RDVDP043,Ooloo Road,2km East of Dorat Road,Darwin,2.2,60,60,0,0,0,2019 2020 2021 2022 2023,1
+RDVDP044,Kakadu Highway,19km East of Stuart Highway,Darwin,2.2,60,60,0,0,0,2019 2020 2021 2022 2023,1
+RDVDP049,Stuart Highway,500m North of Cox Peninsula Road,Darwin,2.2,60,60,0,0,0,2019 2020 2021 2022 2023,0
+RDVDP056,Port Keats Road,5km West of Daly River Crossing,Darwin,2.2,36,60,24,12,16,2020 2022 2023,0
+REVDP001,Central Arnhem Road,35km West of Dhupuma Turn Off,East Arnhem,2.2,60,60,0,0,0,2019 2020 2021 2022 2023,0
+RKVDP001,Stuart Highway,20km North of Katherine River Bridge,Katherine,2.2,60,60,0,0,0,2019 2020 2021 2022 2023,1
+RKVDP003,Stuart Highway,19km North of Carpentaria Highway,Katherine,2.2,60,60,0,0,0,2019 2020 2021 2022 2023,1
+RKVDP004,Victoria Highway,13km West of Stuart Highway,Katherine,2.2,60,60,0,0,0,2019 2020 2021 2022 2023,1
+RKVDP005,Buntine Highway,1km South of Top Springs,Katherine,2.2,60,60,0,0,0,2019 2020 2021 2022 2023,1
+RKVDP006,Central Arnhem,1km East of Stuart Highway,Katherine,2.2,60,60,0,0,2,2019 2020 2021 2022 2023,1
+RKVDP007,Roper Highway,44km East of Stuart Highway,Katherine,2.2,60,60,0,0,0,2019 2020 2021 2022 2023,0
+RKVDP008,Carpentaria Highway,2km East of Stuart Highway,Katherine,2.2,60,60,0,0,9,2019 2020 2021 2022 2023,1
+RKVDP009,Katherine Gorge,10km East of Stuart Highway,Katherine,2.2,60,60,0,0,0,2019 2020 2021 2022 2023,1
+RKVDP010,Victoria Highway,24km West of Timber Creek,Katherine,2.2,60,60,0,0,0,2019 2020 2021 2022 2023,1
+RKVDP012,Stuart Highway,6km South of Cutta Cutta Caves,Katherine,2.2,60,60,0,0,0,2019 2020 2021 2022 2023,1
+RTVDP001,Stuart Highway,100m North of Threeways,Tennant Creek,2.2,60,60,0,0,1,2019 2020 2021 2022 2023,1
+RTVDP002,Stuart Highway,10km South of Tennant Creek,Tennant Creek,2.2,60,60,0,0,0,2019 2020 2021 2022 2023,1
+RTVDP003,Stuart Highway,5km South of Threeways,Tennant Creek,2.2,60,60,0,0,0,2019 2020 2021 2022 2023,1
+RTVDP005,Barkly Highway,8km East of Avon Downs,Tennant Creek,2.2,60,60,0,0,0,2019 2020 2021 2022 2023,1
+RTVDP006,Tablelands Highway,1km North of Barkly Highway,Tennant Creek,2.2,60,60,0,0,0,2019 2020 2021 2022 2023,1
+RTVDP007,Barkly Highway,100km East of Threeways,Tennant Creek,2.2,60,60,0,0,0,2019 2020 2021 2022 2023,1
+UAVDP002,Stuart Highway,South of Woods Terrace,Alice Springs,1.2,60,60,0,0,0,2019 2020 2021 2022 2023,1
+UAVDP003,Undoolya Road,West of Kurrajong Drive,Alice Springs,1.2,60,60,0,0,0,2019 2020 2021 2022 2023,0
+UAVDP004,Larapinta Drive,West of George Crescent,Alice Springs,1.2,60,60,0,0,0,2019 2020 2021 2022 2023,1
+UAVDP005,Stuart Highway,South of Skinner Street,Alice Springs,1.2,60,60,0,0,0,2019 2020 2021 2022 2023,0
+UAVDP007,Stuart Highway,At Heavitree Gap,Alice Springs,1.2,60,60,0,0,0,2019 2020 2021 2022 2023,0
+UAVDP008,Stott Terrace,West of Sadadeen Road,Alice Springs,1.2,60,60,0,0,0,2019 2020 2021 2022 2023,1
+UAVDP009,Stott Terrace,Between Bath and Hartley Street,Alice Springs,1.2,60,60,0,0,0,2019 2020 2021 2022 2023,1
+UAVDP010,Stuart Highway,1km North of Airport Turnoff,Alice Springs,1.2,60,60,0,0,0,2019 2020 2021 2022 2023,0
+UAVDP011,Ross Highway,Between round-a-bout and,Alice Springs,1.2,60,60,0,0,0,2019 2020 2021 2022 2023,1
+UAVDP012,Stephens Road,50m West of Barrett Drive,Alice Springs,1.2,60,60,0,0,0,2019 2020 2021 2022 2023,1
+UAVDP013,Larapinta Drive,50m West of Battarbee Street,Alice Springs,1.2,60,60,0,0,0,2019 2020 2021 2022 2023,1
+UDVDP001,Stuart Highway,200m East of Bagot Road Intersection,Darwin,1.2,60,60,0,0,0,2019 2020 2021 2022 2023,1
+UDVDP002,Bagot Road,50m South of Nemaluk Drive,Darwin,1.2,60,60,0,0,0,2019 2020 2021 2022 2023,1
+UDVDP003,Stuart Highway,10m South of Duke Street,Darwin,1.2,60,60,0,0,0,2019 2020 2021 2022 2023,1
+UDVDP004,Gilruth Avenue,At Darwin Highschool Crossing,Darwin,1.2,60,60,0,0,0,2019 2020 2021 2022 2023,1
+UDVDP005,Dick Ward Drive,At Treatment Works,Darwin,1.2,60,60,0,0,0,2019 2020 2021 2022 2023,1
+UDVDP006,Tiger Brennan Drive,200m North of Gothenberg Crescent,Darwin,1.2,60,60,0,0,0,2019 2020 2021 2022 2023,1
+UDVDP007,McMinn Street,50m East of Daly Street,Darwin,1.2,60,60,0,0,0,2019 2020 2021 2022 2023,0
+UDVDP008,McMillans Road,100m East of Sabine Road,Darwin,1.2,60,60,0,0,0,2019 2020 2021 2022 2023,0
+UDVDP009,Trower Road,50m West of Ryland Road,Darwin,1.2,60,60,0,0,0,2019 2020 2021 2022 2023,1
+UDVDP010,Stuart Highway,400m East of Berrimah Road,Darwin,1.2,60,60,0,0,0,2019 2020 2021 2022 2023,1
+UDVDP012,Vanderlin Drive,100m North of Manunda Terrace,Darwin,1.2,60,60,0,0,0,2019 2020 2021 2022 2023,1
+UDVDP013,Vanderlin Drive,100m West of Lee Point Road,Darwin,1.2,60,60,0,0,0,2019 2020 2021 2022 2023,1
+UDVDP014,Stuart Highway,50m West of Amy Johnson Avenue,Darwin,1.2,60,60,0,0,0,2019 2020 2021 2022 2023,1
+UDVDP015,Roystonea Avenue,100m West of Yarrawonga Road,Darwin,1.2,60,60,0,0,0,2019 2020 2021 2022 2023,0
+UDVDP016,Tiger Brennan Drive,500m West of Hook Road,Darwin,1.2,60,60,0,0,0,2019 2020 2021 2022 2023,1
+UDVDP017,Stuart Highway,500m West of Howard Springs Road,Darwin,1.2,60,60,0,0,0,2019 2020 2021 2022 2023,1
+UDVDP018,Howard Springs Road,500m East of Stuart Highway,Darwin,1.2,60,60,0,0,0,2019 2020 2021 2022 2023,0
+UDVDP019,Arnhem Highway,500m East of Stuart Highway,Darwin,1.2,60,60,0,0,0,2019 2020 2021 2022 2023,1
+UDVDP020,Stuart Highway,500m North of Arnhem Highway,Darwin,1.2,60,60,0,0,0,2019 2020 2021 2022 2023,1
+UDVDP021,McMillans Road,500m North of Stuart Highway,Darwin,1.2,60,60,0,0,0,2019 2020 2021 2022 2023,0
+UDVDP022,Tiger Brennan Drive,800m West of Berrimah Road,Darwin,1.2,60,60,0,0,0,2019 2020 2021 2022 2023,1
+UDVDP023,Lambrick Avenue,200m West of Stuart Highway,Darwin,1.2,60,60,0,0,0,2019 2020 2021 2022 2023,0
+UDVDP024,Temple Terrace,100m South of Stuart Highway,Darwin,1.2,60,60,0,0,0,2019 2020 2021 2022 2023,1
+UDVDP026,Amy Johnson Avenue,500m South of Boulter Road,Darwin,1.2,60,60,0,0,0,2019 2020 2021 2022 2023,1
+UDVDP028,Berrimah Road,400m South of Tiger Brennan Drive,Darwin,1.2,60,60,0,0,1,2019 2020 2021 2022 2023,0
+UDVDP029,Berrimah Road,350m West of Casey Street,Darwin,1.2,60,60,0,0,0,2019 2020 2021 2022 2023,1
+UDVDP030,Roystonea Avenue,Inbound Ramp to TBD,Darwin,1.2,24,60,36,36,0,2019 2020,0
+UDVDP032,Tiger Brennan Drive,Outbound Ramp to Roystonea Avenue,Darwin,1.2,24,60,36,36,0,2019 2020,0
+UDVDP034,Stuart Highway,500m South of Bees Creek Road,Darwin,1.2,60,60,0,0,0,2019 2020 2021 2022 2023,0
+UDVDP061,Elrundie Avenue,200m South of University Avenue,Darwin,1.2,60,60,0,0,0,2019 2020 2021 2022 2023,1
+UDVDP085,Kirkland Road,500m West of Wishart Road,Darwin,1.2,60,60,0,0,0,2019 2020 2021 2022 2023,0
+UKVDP001,Stuart Highway,50m North of Katherine River Bridge,Katherine,1.2,60,60,0,0,0,2019 2020 2021 2022 2023,0
+UKVDP002,Stuart Highway,100m South of Victoria Highway,Katherine,1.2,60,60,0,0,0,2019 2020 2021 2022 2023,0
+UKVDP003,Victoria Highway,500m West of Katherine Terrace,Katherine,1.2,60,60,0,0,0,2019 2020 2021 2022 2023,0
+UKVDP004,Giles Street,Mid Second and Third Streets,Katherine,1.2,60,60,0,0,0,2019 2020 2021 2022 2023,0
+UKVDP005,Stuart Highway,500m South of Crawford Street,Katherine,1.2,60,60,0,0,0,2019 2020 2021 2022 2023,0
+UTVDP002,Stuart Highway,50m North of Garnett Street,Tennant Creek,1.2,60,60,0,0,0,2019 2020 2021 2022 2023,1
